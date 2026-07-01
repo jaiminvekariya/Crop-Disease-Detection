@@ -1,0 +1,40 @@
+
+{% extends "base.html" %} {% block content %}
+
+<h3 style="text-align: center;">List of Crops on which model can be used for prediction</h3>
+<img src="{{url_for('static', filename='Screenshot_3.png')}}" alt="List of supported crops" style="display: block; margin: auto;" />
+<h3 style="text-align: center;">List of Crop Diseases on which model can be used for prediction</h3>
+
+<img src="{{url_for('static', filename='Screenshot_2.png')}}" alt="List of supported crop diseases" style="display: block; margin: auto;" />
+<h3 style="text-align: center;">Use clear images of leaves on which our model can convolve and identify disease if exists</h3>
+<h3 style="text-align: center;"> Here is an example image</h3>
+<img src="{{url_for('static', filename='strawberry-plant-leaf-spot.jpg')}}" alt="Example of a leaf image for analysis" style="height: 224px; width:224px; display: block; margin: auto;"/>
+
+<div>
+    <form id="upload-file" method="post" enctype="multipart/form-data">
+        <label for="imageUpload" class="upload-label">
+            Choose...
+        </label>
+        <input type="file" name="file" id="imageUpload" accept=".png, .jpg, .jpeg">
+    </form>
+
+    <div class="image-section" style="display:none;">
+        <div class="img-preview">
+            <div id="imagePreview">
+            </div>
+        </div>
+        <div>
+            <button type="button" class="btn btn-primary btn-lg " id="btn-predict">Predict!</button>
+        </div>
+    </div>
+
+    <div class="loader" style="display:none;"></div>
+    <h4> Predicted Output is:</h4>
+    <h3 id="result">
+        <span> </span>
+    </h3>
+    <h4> Thanks for the visit</h4>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,16 @@
+# Python virtual environments
+venv/
+venv311/
+__pycache__/
+*.py[cod]
+
+# Local uploads and generated files
+uploads/
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
