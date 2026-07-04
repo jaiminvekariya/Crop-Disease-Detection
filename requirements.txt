@@ -1,0 +1,6 @@
+Flask
+gevent
+numpy
+Pillow
+tensorflow
+h5pyPackage 
